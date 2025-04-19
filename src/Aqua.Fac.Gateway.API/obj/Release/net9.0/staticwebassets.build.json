@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "NNiUOgzIYoO/vM+lr9UaoaL5d6+NnnvnGuaG9d/YGtc=",
+  "Source": "Aqua.Fac.Gateway.API",
+  "BasePath": "_content/Aqua.Fac.Gateway.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,11 @@
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\bin\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.deps.json
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\bin\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\bin\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.pdb
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.AssemblyInfo.cs
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\refint\Aqua.Fac.Gateway.SharedKernel.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\Aqua.Fac.Gateway.SharedKernel.pdb
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.SharedKernel\obj\Release\net9.0\ref\Aqua.Fac.Gateway.SharedKernel.dll

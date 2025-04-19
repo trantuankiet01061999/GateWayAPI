@@ -1,0 +1,17 @@
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.Core.deps.json
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.Core.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.Core.pdb
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.SharedKernel.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.SharedKernel.pdb
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.csproj.AssemblyReference.cache
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.AssemblyInfoInputs.cache
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.AssemblyInfo.cs
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.csproj.CoreCompileInputs.cache
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.DBE2CCE1.Up2Date
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\refint\Aqua.Fac.Gateway.Core.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\Aqua.Fac.Gateway.Core.pdb
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\obj\Debug\net9.0\ref\Aqua.Fac.Gateway.Core.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.Infrastructure.dll
+C:\Users\240108074\source\repos\dotnet\AquaFacGateway\src\Aqua.Fac.Gateway.Core\bin\Debug\net9.0\Aqua.Fac.Gateway.Infrastructure.pdb
