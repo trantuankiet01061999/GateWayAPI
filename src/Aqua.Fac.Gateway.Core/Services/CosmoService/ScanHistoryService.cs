@@ -26,10 +26,10 @@ namespace Aqua.Fac.Gateway.Core.Services
                     await connection.OpenAsync();
 
                     string query = @"
-                        SELECT HOUR(ScanTime) AS Hour, COUNT(*) AS Count
+                        SELECT HOUR(ScanTime) +1 AS Hour, COUNT(*) AS Count
                         FROM bns_pm_scanhistory_month
                         WHERE Work_Cell_Code = @Work_Cell_Code AND DATE(ScanTime) = @Date
-                        GROUP BY HOUR(ScanTime)";
+                        GROUP BY HOUR(ScanTime) +1";
 
                     //string query = @"
                     //    SELECT HOUR(DATE_ADD(ScanTime, INTERVAL -1 HOUR)) AS Hour, COUNT(*) AS Count
